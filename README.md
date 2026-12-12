@@ -1,4 +1,3 @@
-<!-- fallback_GasFeeOptimizer_20261212231235_32557 -->
 
 # GasFeeOptimizer
 
